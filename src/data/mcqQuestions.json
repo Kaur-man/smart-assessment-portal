@@ -1,0 +1,652 @@
+[
+  {
+    "id": "q1",
+    "question": "What is the average time complexity of binary search?",
+    "options": [
+      "O(log n)",
+      "O(n)",
+      "O(n²)",
+      "O(1)"
+    ],
+    "correctAnswer": 0,
+    "subject": "Data Structures",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q2",
+    "question": "Which language is primarily used for web styling?",
+    "options": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Python"
+    ],
+    "correctAnswer": 1,
+    "subject": "Algorithms",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q3",
+    "question": "Which SQL command retrieves data from a table?",
+    "options": [
+      "SELECT",
+      "INSERT",
+      "UPDATE",
+      "DELETE"
+    ],
+    "correctAnswer": 2,
+    "subject": "Web Dev",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q4",
+    "question": "Which data structure uses LIFO principle?",
+    "options": [
+      "Stack",
+      "Queue",
+      "Tree",
+      "Graph"
+    ],
+    "correctAnswer": 3,
+    "subject": "Databases",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q5",
+    "question": "Which protocol is connection-oriented?",
+    "options": [
+      "TCP",
+      "UDP",
+      "HTTP",
+      "FTP"
+    ],
+    "correctAnswer": 0,
+    "subject": "Programming",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q6",
+    "question": "What is the average time complexity of binary search? (Variant 2)",
+    "options": [
+      "O(log n)",
+      "O(n)",
+      "O(n²)",
+      "O(1)"
+    ],
+    "correctAnswer": 1,
+    "subject": "Data Structures",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q7",
+    "question": "Which language is primarily used for web styling? (Variant 2)",
+    "options": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Python"
+    ],
+    "correctAnswer": 2,
+    "subject": "Algorithms",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q8",
+    "question": "Which SQL command retrieves data from a table? (Variant 2)",
+    "options": [
+      "SELECT",
+      "INSERT",
+      "UPDATE",
+      "DELETE"
+    ],
+    "correctAnswer": 3,
+    "subject": "Web Dev",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q9",
+    "question": "Which data structure uses LIFO principle? (Variant 2)",
+    "options": [
+      "Stack",
+      "Queue",
+      "Tree",
+      "Graph"
+    ],
+    "correctAnswer": 0,
+    "subject": "Databases",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q10",
+    "question": "Which protocol is connection-oriented? (Variant 2)",
+    "options": [
+      "TCP",
+      "UDP",
+      "HTTP",
+      "FTP"
+    ],
+    "correctAnswer": 1,
+    "subject": "Programming",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q11",
+    "question": "What is the average time complexity of binary search? (Variant 3)",
+    "options": [
+      "O(log n)",
+      "O(n)",
+      "O(n²)",
+      "O(1)"
+    ],
+    "correctAnswer": 2,
+    "subject": "Data Structures",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q12",
+    "question": "Which language is primarily used for web styling? (Variant 3)",
+    "options": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Python"
+    ],
+    "correctAnswer": 3,
+    "subject": "Algorithms",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q13",
+    "question": "Which SQL command retrieves data from a table? (Variant 3)",
+    "options": [
+      "SELECT",
+      "INSERT",
+      "UPDATE",
+      "DELETE"
+    ],
+    "correctAnswer": 0,
+    "subject": "Web Dev",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q14",
+    "question": "Which data structure uses LIFO principle? (Variant 3)",
+    "options": [
+      "Stack",
+      "Queue",
+      "Tree",
+      "Graph"
+    ],
+    "correctAnswer": 1,
+    "subject": "Databases",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q15",
+    "question": "Which protocol is connection-oriented? (Variant 3)",
+    "options": [
+      "TCP",
+      "UDP",
+      "HTTP",
+      "FTP"
+    ],
+    "correctAnswer": 2,
+    "subject": "Programming",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q16",
+    "question": "What is the average time complexity of binary search? (Variant 4)",
+    "options": [
+      "O(log n)",
+      "O(n)",
+      "O(n²)",
+      "O(1)"
+    ],
+    "correctAnswer": 3,
+    "subject": "Data Structures",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q17",
+    "question": "Which language is primarily used for web styling? (Variant 4)",
+    "options": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Python"
+    ],
+    "correctAnswer": 0,
+    "subject": "Algorithms",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q18",
+    "question": "Which SQL command retrieves data from a table? (Variant 4)",
+    "options": [
+      "SELECT",
+      "INSERT",
+      "UPDATE",
+      "DELETE"
+    ],
+    "correctAnswer": 1,
+    "subject": "Web Dev",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q19",
+    "question": "Which data structure uses LIFO principle? (Variant 4)",
+    "options": [
+      "Stack",
+      "Queue",
+      "Tree",
+      "Graph"
+    ],
+    "correctAnswer": 2,
+    "subject": "Databases",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q20",
+    "question": "Which protocol is connection-oriented? (Variant 4)",
+    "options": [
+      "TCP",
+      "UDP",
+      "HTTP",
+      "FTP"
+    ],
+    "correctAnswer": 3,
+    "subject": "Programming",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q21",
+    "question": "What is the average time complexity of binary search? (Variant 5)",
+    "options": [
+      "O(log n)",
+      "O(n)",
+      "O(n²)",
+      "O(1)"
+    ],
+    "correctAnswer": 0,
+    "subject": "Data Structures",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q22",
+    "question": "Which language is primarily used for web styling? (Variant 5)",
+    "options": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Python"
+    ],
+    "correctAnswer": 1,
+    "subject": "Algorithms",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q23",
+    "question": "Which SQL command retrieves data from a table? (Variant 5)",
+    "options": [
+      "SELECT",
+      "INSERT",
+      "UPDATE",
+      "DELETE"
+    ],
+    "correctAnswer": 2,
+    "subject": "Web Dev",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q24",
+    "question": "Which data structure uses LIFO principle? (Variant 5)",
+    "options": [
+      "Stack",
+      "Queue",
+      "Tree",
+      "Graph"
+    ],
+    "correctAnswer": 3,
+    "subject": "Databases",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q25",
+    "question": "Which protocol is connection-oriented? (Variant 5)",
+    "options": [
+      "TCP",
+      "UDP",
+      "HTTP",
+      "FTP"
+    ],
+    "correctAnswer": 0,
+    "subject": "Programming",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q26",
+    "question": "What is the average time complexity of binary search? (Variant 6)",
+    "options": [
+      "O(log n)",
+      "O(n)",
+      "O(n²)",
+      "O(1)"
+    ],
+    "correctAnswer": 1,
+    "subject": "Data Structures",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q27",
+    "question": "Which language is primarily used for web styling? (Variant 6)",
+    "options": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Python"
+    ],
+    "correctAnswer": 2,
+    "subject": "Algorithms",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q28",
+    "question": "Which SQL command retrieves data from a table? (Variant 6)",
+    "options": [
+      "SELECT",
+      "INSERT",
+      "UPDATE",
+      "DELETE"
+    ],
+    "correctAnswer": 3,
+    "subject": "Web Dev",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q29",
+    "question": "Which data structure uses LIFO principle? (Variant 6)",
+    "options": [
+      "Stack",
+      "Queue",
+      "Tree",
+      "Graph"
+    ],
+    "correctAnswer": 0,
+    "subject": "Databases",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q30",
+    "question": "Which protocol is connection-oriented? (Variant 6)",
+    "options": [
+      "TCP",
+      "UDP",
+      "HTTP",
+      "FTP"
+    ],
+    "correctAnswer": 1,
+    "subject": "Programming",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q31",
+    "question": "What is the average time complexity of binary search? (Variant 7)",
+    "options": [
+      "O(log n)",
+      "O(n)",
+      "O(n²)",
+      "O(1)"
+    ],
+    "correctAnswer": 2,
+    "subject": "Data Structures",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q32",
+    "question": "Which language is primarily used for web styling? (Variant 7)",
+    "options": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Python"
+    ],
+    "correctAnswer": 3,
+    "subject": "Algorithms",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q33",
+    "question": "Which SQL command retrieves data from a table? (Variant 7)",
+    "options": [
+      "SELECT",
+      "INSERT",
+      "UPDATE",
+      "DELETE"
+    ],
+    "correctAnswer": 0,
+    "subject": "Web Dev",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q34",
+    "question": "Which data structure uses LIFO principle? (Variant 7)",
+    "options": [
+      "Stack",
+      "Queue",
+      "Tree",
+      "Graph"
+    ],
+    "correctAnswer": 1,
+    "subject": "Databases",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q35",
+    "question": "Which protocol is connection-oriented? (Variant 7)",
+    "options": [
+      "TCP",
+      "UDP",
+      "HTTP",
+      "FTP"
+    ],
+    "correctAnswer": 2,
+    "subject": "Programming",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q36",
+    "question": "What is the average time complexity of binary search? (Variant 8)",
+    "options": [
+      "O(log n)",
+      "O(n)",
+      "O(n²)",
+      "O(1)"
+    ],
+    "correctAnswer": 3,
+    "subject": "Data Structures",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q37",
+    "question": "Which language is primarily used for web styling? (Variant 8)",
+    "options": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Python"
+    ],
+    "correctAnswer": 0,
+    "subject": "Algorithms",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q38",
+    "question": "Which SQL command retrieves data from a table? (Variant 8)",
+    "options": [
+      "SELECT",
+      "INSERT",
+      "UPDATE",
+      "DELETE"
+    ],
+    "correctAnswer": 1,
+    "subject": "Web Dev",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q39",
+    "question": "Which data structure uses LIFO principle? (Variant 8)",
+    "options": [
+      "Stack",
+      "Queue",
+      "Tree",
+      "Graph"
+    ],
+    "correctAnswer": 2,
+    "subject": "Databases",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q40",
+    "question": "Which protocol is connection-oriented? (Variant 8)",
+    "options": [
+      "TCP",
+      "UDP",
+      "HTTP",
+      "FTP"
+    ],
+    "correctAnswer": 3,
+    "subject": "Programming",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q41",
+    "question": "What is the average time complexity of binary search? (Variant 9)",
+    "options": [
+      "O(log n)",
+      "O(n)",
+      "O(n²)",
+      "O(1)"
+    ],
+    "correctAnswer": 0,
+    "subject": "Data Structures",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q42",
+    "question": "Which language is primarily used for web styling? (Variant 9)",
+    "options": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Python"
+    ],
+    "correctAnswer": 1,
+    "subject": "Algorithms",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q43",
+    "question": "Which SQL command retrieves data from a table? (Variant 9)",
+    "options": [
+      "SELECT",
+      "INSERT",
+      "UPDATE",
+      "DELETE"
+    ],
+    "correctAnswer": 2,
+    "subject": "Web Dev",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q44",
+    "question": "Which data structure uses LIFO principle? (Variant 9)",
+    "options": [
+      "Stack",
+      "Queue",
+      "Tree",
+      "Graph"
+    ],
+    "correctAnswer": 3,
+    "subject": "Databases",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q45",
+    "question": "Which protocol is connection-oriented? (Variant 9)",
+    "options": [
+      "TCP",
+      "UDP",
+      "HTTP",
+      "FTP"
+    ],
+    "correctAnswer": 0,
+    "subject": "Programming",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q46",
+    "question": "What is the average time complexity of binary search? (Variant 10)",
+    "options": [
+      "O(log n)",
+      "O(n)",
+      "O(n²)",
+      "O(1)"
+    ],
+    "correctAnswer": 1,
+    "subject": "Data Structures",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q47",
+    "question": "Which language is primarily used for web styling? (Variant 10)",
+    "options": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Python"
+    ],
+    "correctAnswer": 2,
+    "subject": "Algorithms",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q48",
+    "question": "Which SQL command retrieves data from a table? (Variant 10)",
+    "options": [
+      "SELECT",
+      "INSERT",
+      "UPDATE",
+      "DELETE"
+    ],
+    "correctAnswer": 3,
+    "subject": "Web Dev",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q49",
+    "question": "Which data structure uses LIFO principle? (Variant 10)",
+    "options": [
+      "Stack",
+      "Queue",
+      "Tree",
+      "Graph"
+    ],
+    "correctAnswer": 0,
+    "subject": "Databases",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q50",
+    "question": "Which protocol is connection-oriented? (Variant 10)",
+    "options": [
+      "TCP",
+      "UDP",
+      "HTTP",
+      "FTP"
+    ],
+    "correctAnswer": 1,
+    "subject": "Programming",
+    "difficulty": "hard"
+  }
+]

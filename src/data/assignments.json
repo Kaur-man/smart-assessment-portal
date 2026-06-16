@@ -1,0 +1,50 @@
+[
+  {
+    "id": "a1",
+    "title": "Data Structures Research Paper",
+    "description": "Write a comprehensive research paper on binary search trees, including time complexity analysis and real-world applications.",
+    "subject": "Computer Science",
+    "dueDate": "2026-06-25",
+    "maxMarks": 100,
+    "status": "active",
+    "createdBy": "u1",
+    "createdAt": "2026-06-01",
+    "attachments": ["assignment_guidelines.pdf"]
+  },
+  {
+    "id": "a2",
+    "title": "Web Development Project",
+    "description": "Build a responsive portfolio website using HTML, CSS, and JavaScript. Include at least 3 pages and a contact form.",
+    "subject": "Web Development",
+    "dueDate": "2026-07-05",
+    "maxMarks": 150,
+    "status": "active",
+    "createdBy": "u1",
+    "createdAt": "2026-06-05",
+    "attachments": ["project_rubric.pdf"]
+  },
+  {
+    "id": "a3",
+    "title": "Database Design Assignment",
+    "description": "Design an ER diagram and normalized database schema for a library management system.",
+    "subject": "Database Systems",
+    "dueDate": "2026-06-20",
+    "maxMarks": 80,
+    "status": "active",
+    "createdBy": "u1",
+    "createdAt": "2026-05-28",
+    "attachments": []
+  },
+  {
+    "id": "a4",
+    "title": "Algorithm Analysis Report",
+    "description": "Compare sorting algorithms (Quick Sort, Merge Sort, Heap Sort) with empirical performance data.",
+    "subject": "Algorithms",
+    "dueDate": "2026-07-15",
+    "maxMarks": 120,
+    "status": "draft",
+    "createdBy": "u1",
+    "createdAt": "2026-06-10",
+    "attachments": []
+  }
+]

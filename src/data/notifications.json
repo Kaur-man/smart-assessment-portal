@@ -1,0 +1,47 @@
+[
+  {
+    "id": "n1",
+    "userId": "u1",
+    "title": "New Submission Received",
+    "message": "Alex Johnson submitted the Data Structures Research Paper assignment.",
+    "type": "submission",
+    "read": false,
+    "createdAt": "2026-06-14T10:30:00"
+  },
+  {
+    "id": "n2",
+    "userId": "u1",
+    "title": "Test Completed",
+    "message": "Emma Wilson completed the Computer Science Fundamentals Quiz with 84% score.",
+    "type": "test",
+    "read": false,
+    "createdAt": "2026-06-13T16:45:00"
+  },
+  {
+    "id": "n3",
+    "userId": "u2",
+    "title": "Assignment Due Soon",
+    "message": "Database Design Assignment is due in 4 days. Don't forget to submit!",
+    "type": "reminder",
+    "read": false,
+    "createdAt": "2026-06-16T08:00:00"
+  },
+  {
+    "id": "n4",
+    "userId": "u2",
+    "title": "New Test Available",
+    "message": "Web Development Quick Test is now live. Use PIN: 739204 to join.",
+    "type": "test",
+    "read": true,
+    "createdAt": "2026-06-12T09:00:00"
+  },
+  {
+    "id": "n5",
+    "userId": "u3",
+    "title": "Grade Published",
+    "message": "Your Database Design Assignment has been graded: 72/80.",
+    "type": "grade",
+    "read": false,
+    "createdAt": "2026-06-13T11:20:00"
+  }
+]

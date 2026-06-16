@@ -1,0 +1,35 @@
+[
+  {
+    "id": "s1",
+    "assignmentId": "a1",
+    "studentId": "u2",
+    "studentName": "Alex Johnson",
+    "fileName": "binary_trees_research.pdf",
+    "submittedAt": "2026-06-14T10:30:00",
+    "status": "submitted",
+    "grade": null,
+    "feedback": null
+  },
+  {
+    "id": "s2",
+    "assignmentId": "a3",
+    "studentId": "u3",
+    "studentName": "Emma Wilson",
+    "fileName": "library_er_diagram.pdf",
+    "submittedAt": "2026-06-12T14:15:00",
+    "status": "graded",
+    "grade": 72,
+    "feedback": "Good ER diagram. Consider adding more relationship attributes."
+  },
+  {
+    "id": "s3",
+    "assignmentId": "a1",
+    "studentId": "u3",
+    "studentName": "Emma Wilson",
+    "fileName": "bst_analysis.docx",
+    "submittedAt": "2026-06-15T09:00:00",
+    "status": "submitted",
+    "grade": null,
+    "feedback": null
+  }
+]

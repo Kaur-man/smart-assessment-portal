@@ -1,0 +1,38 @@
+[
+  {
+    "id": "r1",
+    "testId": "t1",
+    "studentId": "u2",
+    "studentName": "Alex Johnson",
+    "score": 42,
+    "totalQuestions": 50,
+    "percentage": 84,
+    "timeTaken": 2340,
+    "completedAt": "2026-06-13T15:30:00",
+    "answers": {}
+  },
+  {
+    "id": "r2",
+    "testId": "t1",
+    "studentId": "u3",
+    "studentName": "Emma Wilson",
+    "score": 38,
+    "totalQuestions": 50,
+    "percentage": 76,
+    "timeTaken": 2580,
+    "completedAt": "2026-06-13T16:45:00",
+    "answers": {}
+  },
+  {
+    "id": "r3",
+    "testId": "t2",
+    "studentId": "u2",
+    "studentName": "Alex Johnson",
+    "score": 45,
+    "totalQuestions": 50,
+    "percentage": 90,
+    "timeTaken": 1620,
+    "completedAt": "2026-06-14T11:00:00",
+    "answers": {}
+  }
+]

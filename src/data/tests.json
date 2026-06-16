@@ -1,0 +1,41 @@
+[
+  {
+    "id": "t1",
+    "title": "Computer Science Fundamentals Quiz",
+    "description": "Comprehensive MCQ test covering programming basics, data structures, and algorithms.",
+    "subject": "Computer Science",
+    "pin": "482917",
+    "duration": 45,
+    "totalQuestions": 50,
+    "status": "active",
+    "createdBy": "u1",
+    "createdAt": "2026-06-10",
+    "questionSetId": "qs1"
+  },
+  {
+    "id": "t2",
+    "title": "Web Development Quick Test",
+    "description": "Short assessment on HTML, CSS, and JavaScript fundamentals.",
+    "subject": "Web Development",
+    "pin": "739204",
+    "duration": 30,
+    "totalQuestions": 50,
+    "status": "active",
+    "createdBy": "u1",
+    "createdAt": "2026-06-12",
+    "questionSetId": "qs1"
+  },
+  {
+    "id": "t3",
+    "title": "Database Systems Assessment",
+    "description": "Test your knowledge of SQL, normalization, and database design principles.",
+    "subject": "Database Systems",
+    "pin": "156830",
+    "duration": 60,
+    "totalQuestions": 50,
+    "status": "scheduled",
+    "createdBy": "u1",
+    "createdAt": "2026-06-14",
+    "questionSetId": "qs1"
+  }
+]
